@@ -1,0 +1,133 @@
+name: mussa_app
+description: "A professional Tanzanian cake delivery & logistics app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── LOCALIZATION & INTERNATIONALIZATION ──
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+  # ── CORE FIREBASE ──
+  firebase_core: ^4.9.0
+  firebase_auth: ^6.5.1
+  cloud_firestore: ^6.4.1
+  firebase_database: ^12.4.1
+  firebase_storage: ^13.4.1
+  firebase_messaging: ^16.2.2
+
+  # ── UI & DESIGN ──
+  cupertino_icons: ^1.0.8
+  flutter_screenutil: ^5.9.3
+  cached_network_image: ^3.4.1
+  
+  # ⭐ NEW: Professional UI enhancements
+  shimmer: ^3.0.0                    # Loading skeletons
+  pull_to_refresh: ^2.0.0            # Pull-to-refresh
+  lottie: ^3.1.2                     # Animations
+  flutter_svg: ^2.0.9                # SVG support
+  google_fonts: ^6.1.0               # Beautiful fonts
+
+  # ── MAPS & LOCATION ──
+  google_maps_flutter: ^2.11.0
+  flutter_map: ^6.1.0                # Free alternative to Google Maps
+  latlong2: ^0.9.1
+  geolocator: ^13.0.0
+  geocoding: ^3.0.0
+
+  # ── MEDIA & CONTENT ──
+  image_picker: ^1.2.2
+  audioplayers: ^6.6.0
+  video_player: ^2.8.1               # ⭐ NEW: Video support
+  photo_view: ^0.14.0                # ⭐ NEW: Image zoom/view
+
+  # ── CHARTS & DATA VISUALIZATION ──
+  fl_chart: ^1.2.0
+
+  # ── LOCAL STORAGE ──
+  shared_preferences: ^2.3.5
+  hive: ^2.2.3                       # ⭐ NEW: Fast local database
+  get_storage: ^2.1.1                # ⭐ NEW: Simple storage
+
+  # ── UTILITIES ──
+  url_launcher: ^6.3.1
+  uuid: ^4.0.0                       # ⭐ NEW: Unique ID generation
+  logger: ^2.1.0                     # ⭐ NEW: Better logging
+
+  # ── STATE MANAGEMENT (Choose one or two) ──
+  provider: ^6.1.0                   # ⭐ NEW: Recommended for beginners
+  # riverpod: ^2.4.0                 # ⭐ Alternative: More powerful
+  # GetX: ^4.6.5                     # ⭐ Alternative: All-in-one
+
+  # ── HTTP & NETWORKING ──
+  dio: ^5.4.0                        # ⭐ NEW: Better than http
+
+  # ── CODE GENERATION ──
+  freezed_annotation: ^2.4.1         # ⭐ NEW: Immutable models
+  json_annotation: ^4.8.1            # ⭐ NEW: JSON serialization
+  lucide_icons: ^0.257.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+  
+  # ⭐ NEW: Code generation tools
+  build_runner: ^2.4.8
+  freezed: ^2.4.1
+  json_serializable: ^6.7.1
+
+  # ⭐ NEW: Testing
+  mockito: ^5.4.4
+  mocktail: ^1.0.0
+
+  # ⭐ NEW: Development tools
+  flutter_gen: ^5.3.0+1              # Asset generation
+
+flutter:
+  generate: true                      # Enable flutter_gen
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/                  # ⭐ NEW: Separate icons folder
+    - assets/animations/             # ⭐ NEW: Lottie animations
+    - assets/fonts/                  # ⭐ NEW: Custom fonts folder
+
+  # ⭐ NEW: Custom fonts
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/images/app_icon.png"
+
+# ⭐ NEW: Flutter gen configuration
+flutter_gen:
+  output: lib/gen
+  lineLength: 80
+
+  pubspec:
+    enabled: true

@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "935647886908",
+    "firebase_url": "https://everus-efab7-default-rtdb.firebaseio.com",
+    "project_id": "everus-efab7",
+    "storage_bucket": "everus-efab7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935647886908:android:1f1b5b3fd0d14f82b78d39",
+        "android_client_info": {
+          "package_name": "com.example.everus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmF-13-85HxIBoAO20dLCMD-4NtvSzwpk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935647886908:android:2fbc332eac111325b78d39",
+        "android_client_info": {
+          "package_name": "com.example.mrmussa_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmF-13-85HxIBoAO20dLCMD-4NtvSzwpk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935647886908:android:7e32e3c5ae445bc0b78d39",
+        "android_client_info": {
+          "package_name": "com.example.mussa_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmF-13-85HxIBoAO20dLCMD-4NtvSzwpk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
